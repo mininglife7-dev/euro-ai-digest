@@ -1,4 +1,4 @@
-# EURO AI weekly re-scan: 2026-12-07
+# EURO AI weekly re-scan: 2026-12-14
 
 Catalogue: 79 vendors (checked 2026-10-13). Deadlines tracked: 5.
 
