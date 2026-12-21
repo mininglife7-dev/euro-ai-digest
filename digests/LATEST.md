@@ -1,4 +1,4 @@
-# EURO AI weekly re-scan: 2026-12-14
+# EURO AI weekly re-scan: 2026-12-21
 
 Catalogue: 79 vendors (checked 2026-10-13). Deadlines tracked: 5.
 
@@ -12,5 +12,5 @@ Catalogue: 79 vendors (checked 2026-10-13). Deadlines tracked: 5.
 - 2027-12-02: AI Act high-risk obligations for Annex III systems apply
 
 ## Vendor source links needing a look (internal)
-- none
+- Stability AI: HTTP 0 https://www.stability.ai/
 
